@@ -23,12 +23,12 @@ Nextorを使用すれば2HD(1440k)ディスクも読み書きできるようで�
 
 * 動作確認済USBフロッピーディスクドライブ
 
-東芝 PA2680U 1DD使用可 (OEM元 Y-E DATA USB Floppy Drive (VID:0x057B PID:0x0000))
-オウルテック 1DD使用可 OWL-702EFD-U2 2倍速 (OEM元 Y-E DATA USB Floppy Drive (VID:0x057B PID:0x0000))
+東芝 PA2680U 1DD使用可 (OEM元 Y-E DATA 8U10 (VID:0x057B PID:0x0000))
+オウルテック OWL-702EFD-U2 2倍速 1DD使用可 (OEM元 Y-E DATA 8U12 (VID:0x057B PID:0x0000))
 NEC FD-05PUB 1DD使用不可 (OEM元 TEAC FD-05PUB (VID:0x0644 PID:0x0000))
+シャープ CE-FD05 1DD使用不可 (OEM元 ミツミ電機 D353FUE (VID:0x03EE PID:0x6901))
 
 ※上記以外の多くのドライブも使用可能と思われます。
-※私の個体固有の不具合かもしれませんがFD-05PUBは偶にメディア挿入を検出出来ない状態に陥る事があるようです。
 
 近年流通しているTEAC FD-05PUBによく似た中国製ドライブは2DDディスクが使えない粗悪品でしたご注意ください。
 本物のTEAC FD-05PUBマレーシア製とのことです。
@@ -88,7 +88,7 @@ uf2conv.exeはhttps://github.com/piigaa-densetu-two-dai/MSXpi/tree/main/uf2conv�
 
 4. MSXに刺さっていない状態のジューシードライブをブートモードでPCに接続します。
 
-ジューシードライブ裏面の穴から見えるBOOTSELボタンを押しながらPCとジューシードライブ(USBタイプCコネクターの方)をUSB接続して下さい。
+ジューシードライブ裏面の穴から見えるBOOTSELボタンを押しながらPCとUSB接続して下さい。
 接続が成功するとドライブが認識されます。
 
 5. ジューシードライブに3で作成したfirmware.uf2ファイルを書き込みします。
@@ -98,7 +98,7 @@ uf2conv.exeはhttps://github.com/piigaa-densetu-two-dai/MSXpi/tree/main/uf2conv�
 
 6. 書込みが終わったらPCから外す。
 
-7. ジューシードライブのUSBタイプAコネクターにUSBフロッピーディスクドライブを取り付けて完了。
+7. ジューシードライブのUSBコネクターにUSBフロッピーディスクドライブを取り付けて完了。
 
 〇LEDについて
 
